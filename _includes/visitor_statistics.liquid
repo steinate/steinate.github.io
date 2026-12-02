@@ -1,0 +1,24 @@
+{% if jekyll.environment == 'production' and site.visitor_statistics.enabled %}
+  <section class="visitor-statistics mt-5 mb-4 text-center" aria-labelledby="visitor-statistics-title">
+    <h2 id="visitor-statistics-title">visitors around the world</h2>
+    <p class="text-muted">Homepage views and visitors by country.</p>
+    <a href="{{ site.visitor_statistics.statistics_url | escape }}" target="_blank" rel="noopener noreferrer">
+      <img
+        class="img-fluid"
+        src="{{ site.visitor_statistics.image_url | escape }}"
+        alt="World map showing visitors by country and total homepage pageviews. Open detailed visitor statistics."
+        width="600"
+        height="291"
+        loading="eager"
+        decoding="async"
+        referrerpolicy="strict-origin"
+      >
+    </a>
+    <p class="small text-muted mt-2">
+      Locations are approximate, based on IP addresses.
+      <a href="{{ site.visitor_statistics.statistics_url | escape }}" target="_blank" rel="noopener noreferrer">View statistics</a>
+      &middot;
+      <a href="https://flagcounter.com/privacy.html" target="_blank" rel="noopener noreferrer">Flag Counter privacy</a>
+    </p>
+  </section>
+{% endif %}
