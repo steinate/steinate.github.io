@@ -1,6 +1,39 @@
 ---
 ---
 
+@article{ma2026sagevlaa2,
+  title={SageVLA-A2: Zero-Shot Instruction Following with Unified Autoregressive Reasoning},
+  author={Haoxiang Ma and Jiahao Jiang and Liqun He and Xiaoxu Xu and Yuxiang Zhou and Ziyan He and Jiafei Cao and Jiaqi Peng and Hangxu Liu and Guosheng Li and Zhaxizhuoma and Hongtao Zhang and Yili Tang and Yunsong Zhou and Yang Tian and Junhao Cai and Yangkun Zhu and Yuan Gao and Xing Gao and Dongzhan Zhou and Ming Zhou and Chunhua Shen and Yao Mu and Weinan Zhang},
+  journal={arXiv preprint arXiv:2612.06090},
+  year={2026},
+  month={December},
+  abstract={SageVLA-A2 uses a single autoregressive vision-language model to reason over past observations, predict future images, and plan robot actions. A lightweight flow-matching decoder translates these predictions into continuous control. After training on roughly 18,000 hours of robot demonstrations and three million multimodal question-answer pairs, a single checkpoint follows new manipulation instructions on two robot platforms without task-specific training. The model also uses visual history to recognize and recover from failed grasps.},
+  selected={true},
+  preview={sagevla-a2-teaser.png},
+  arxiv={2612.06090},
+  pdf={https://arxiv.org/pdf/2612.06090},
+  website={https://sage-physicalai.github.io/sagevla-a2/},
+  code={https://github.com/Sage-PhysicalAI/SageVLA-A-series},
+  model={https://huggingface.co/collections/InternRobotics/sagevla-a2},
+}
+
+@article{wei2026roboatom,
+  title={RoboAtom: Large-scale Atomic-Action Supervision for Robot Learning},
+  author={Xueyuan Wei and Xuanxu Wang and Xudong Li and Yuping He and Wanshui Gan and Jiaqi Peng and Wenqi Guo and Jianjun Zhou and Junting Dong and Chunhua Shen and Haoyu Guo and Mulin Yu and Tao Lu},
+  journal={arXiv preprint arXiv:2610.40207},
+  year={2026},
+  month={October},
+  abstract={RoboAtom provides consistent labels for individual skills and their start and end times across robot datasets. RoboAtom-Data covers 1.45 million trajectories with 6.88 million labeled segments. RoboAtom-Bench evaluates how well models identify skills and locate their boundaries, and RoboAtom-Anno automates this annotation process. Training hierarchical robot policies with these labels improves task success on LIBERO-Long, LIBERO-Plus, and RoboTwin compared with training on task-level instructions alone.},
+  selected={true},
+  preview={roboatom-overview.jpg},
+  arxiv={2610.40207},
+  pdf={https://arxiv.org/pdf/2610.40207},
+  website={https://sage-physicalai.github.io/RoboAtom/},
+  code={https://github.com/InternRobotics/RoboAtom},
+  model={https://huggingface.co/InternRobotics/RoboAtom},
+  dataset={https://huggingface.co/datasets/InternRobotics/RoboAtom},
+}
+
 @article{yang2026xnavdp,
   title={X-NavDP: Generalizing Navigation Diffusion Policy to Novel Behavior and Embodiments with Group Q-score Reweighted Matching},
   author={Tianyu Yang and Yiming Zeng and Wenzhe Cai and Yuqiang Yang and Jiaqi Peng and Hui Cheng and Jiangmiao Pang and Tai Wang},
