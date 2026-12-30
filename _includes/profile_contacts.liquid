@@ -1,0 +1,42 @@
+{% assign wechat_image = page.profile.wechat_qr | prepend: '/assets/img/' | relative_url %}
+<div class="profile-contacts">
+  {% if page.profile.wechat_qr %}
+    <a
+      href="{{ wechat_image }}"
+      title="WeChat"
+      aria-label="Show WeChat QR code"
+      aria-haspopup="dialog"
+      aria-controls="profile-wechat"
+      onclick="const popup = document.getElementById('profile-wechat'); if (popup.showModal) { popup.showModal(); return false; }"
+    >
+      <i class="fa-brands fa-weixin" aria-hidden="true"></i>
+    </a>
+  {% endif %}
+  {% if site.data.socials.github_username %}
+    <a href="https://github.com/{{ site.data.socials.github_username }}" title="GitHub" aria-label="GitHub" target="_blank" rel="noopener noreferrer">
+      <i class="fa-brands fa-github" aria-hidden="true"></i>
+    </a>
+  {% endif %}
+  {% if site.data.socials.scholar_userid %}
+    <a
+      href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}"
+      title="Google Scholar"
+      aria-label="Google Scholar"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      <i class="ai ai-google-scholar" aria-hidden="true"></i>
+    </a>
+  {% endif %}
+</div>
+
+{% if page.profile.wechat_qr %}
+  <dialog id="profile-wechat" aria-labelledby="wechat-title" onclick="if (event.target === this) this.close()">
+    <form method="dialog">
+      <strong id="wechat-title">WeChat</strong>
+      <span>{{ page.profile.wechat_id | escape }}</span>
+      <button type="submit" aria-label="Close" autofocus>&times;</button>
+    </form>
+    <img src="{{ wechat_image }}" alt="Scan in WeChat to add {{ page.profile.wechat_id | escape }}" width="968" height="1433" loading="lazy">
+  </dialog>
+{% endif %}

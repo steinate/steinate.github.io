@@ -7,6 +7,8 @@ permalink: /
 profile:
   align: right
   image: pengjiaqi.jpg
+  wechat_id: pjq299792458
+  wechat_qr: wechat-qr.jpg
   image_circular: false # crops the image to make it circular
   # more_info: >
   #   <p>555 your office number</p>

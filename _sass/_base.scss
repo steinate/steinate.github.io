@@ -207,6 +207,85 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.profile-contacts {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin: -0.5rem 0 1rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    font-size: 1.75rem;
+    color: var(--global-text-color);
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-theme-color);
+      text-decoration: none;
+    }
+  }
+
+  .fa-weixin {
+    color: #07b960;
+  }
+
+  .ai-google-scholar {
+    color: #4285f4;
+  }
+}
+
+#profile-wechat {
+  padding: 0;
+  border: 0;
+  border-radius: 1rem;
+  background: white;
+  color: #202124;
+  width: 380px;
+  max-width: 92vw;
+  max-height: 92vh;
+
+  strong,
+  span {
+    color: inherit;
+  }
+
+  &::backdrop {
+    background: rgba(0, 0, 0, 0.6);
+  }
+
+  form {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 0.5rem 0 1rem;
+    margin: 0;
+  }
+
+  button {
+    margin-left: auto;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: inherit;
+    font-size: 1.5rem;
+    cursor: pointer;
+  }
+
+  img {
+    display: block;
+    height: auto;
+    max-height: calc(92vh - 52px);
+    object-fit: contain;
+  }
+}
+
 .profile.float-right {
   margin-left: 1rem;
 }
